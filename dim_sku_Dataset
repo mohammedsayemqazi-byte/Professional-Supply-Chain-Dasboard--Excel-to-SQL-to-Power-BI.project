@@ -1,0 +1,10 @@
+Select 
+    column_name, 
+    data_type, 
+    ordinal_position
+from 
+    Information_schema.columns
+Where 
+    table_name = 'dim_sku';
+
+Select * from dim_sku;
