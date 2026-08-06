@@ -8,3 +8,5 @@ Where
     table_name = 'dim_sku';
 
 Select * from dim_sku;
+
+Select 
