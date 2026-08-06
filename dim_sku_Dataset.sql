@@ -9,4 +9,6 @@ Where
 
 Select * from dim_sku;
 
-Select 
+Select column_name, data_type, ordinal_position
+ from information_schema.columns
+ where table_name = 'dim_sku'

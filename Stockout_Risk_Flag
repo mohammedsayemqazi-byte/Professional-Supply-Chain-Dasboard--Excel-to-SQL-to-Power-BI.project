@@ -11,3 +11,5 @@ create View View_Stockout_Risk as
     From view_fact_all as fa
     JOIN view_safety_stock_per_sku as ssps
     On ssps.sku = fa.sku) ;
+
+    select sum()
