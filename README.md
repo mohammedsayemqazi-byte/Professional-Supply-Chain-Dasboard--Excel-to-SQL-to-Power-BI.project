@@ -6,9 +6,12 @@ The project demonstrates the full journey a real analytics workload takes: sprea
 
 **Tech stack:** Microsoft Excel · PostgreSQL 18 · pgAdmin / psql · VS Code (SQLTools) · Power BI Desktop · DAX
 
+
+## **Dashboard Landing Page View:** ##
+![alt text](image.png)
 ---
 
-## Live files
+# Live files #
 
 | File | Link |
 |---|---|
