@@ -35,3 +35,23 @@ Where
     table_schema Not in ('pg_catalog','information_schema')
 Order by table_name,Table_type
 -----------------------------------------------------------------------------------
+
+-- All Public table names and their  data types--
+Select 
+    table_name, 
+    table_type 
+from information_schema.tables
+ Where table_schema = 'public' 
+Order by table_type, table_name;
+------------------------------------------------------------------------------------
+
+--All column names and their data types for all public tables--
+Select 
+    table_name, 
+    column_name, 
+    data_type
+From information_schema.columns
+Where table_schema = 'public'
+Order by table_name, ordinal_position;
+
+Select * from view_fact_all;
